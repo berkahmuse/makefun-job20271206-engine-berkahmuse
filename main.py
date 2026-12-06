@@ -1,3 +1,5 @@
+"""Emit the 2027 job line: AI diagnoses, the plumber squeezes."""
+
 import os
 from pathlib import Path
 
